@@ -10,6 +10,12 @@ AURA AI Receptionist is a full-stack front-desk kiosk and visitor-security platf
 
 **[Open the live application →](https://aura-ai-receptionist-black.vercel.app)** · **[Netlify →](https://aura-ai-receptionist-kalyan.netlify.app)** · **[Cloudflare →](https://aura-ai-receptionist.saragadamkalyan068-fdc.workers.dev)** · **[Firebase →](https://elated-garden-472910-m2.web.app)** · **[GitHub Pages →](https://kalyan870.github.io/aura-ai-receptionist/)**
 
+## Live preview
+
+![Live screenshot of AURA AI Receptionist](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://aura-ai-receptionist-black.vercel.app)
+
 ## Portfolio highlights
 
 - Built a **multimodal kiosk UI** with an **Anime.js v4** choreographed cinematic landing page, live telemetry stage, and a Canvas holographic avatar visualizer (`Idle`, `Listening`, `Thinking`, `Speaking`).
